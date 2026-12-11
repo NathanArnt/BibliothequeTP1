@@ -1,0 +1,3 @@
+/Users/nathanarnault/Documents/prog/BibliothequeTP1/build/CMakeFiles/app.dir
+/Users/nathanarnault/Documents/prog/BibliothequeTP1/build/CMakeFiles/edit_cache.dir
+/Users/nathanarnault/Documents/prog/BibliothequeTP1/build/CMakeFiles/rebuild_cache.dir

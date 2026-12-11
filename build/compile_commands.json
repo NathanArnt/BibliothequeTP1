@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/build",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/app.dir/app.cpp.o -c /Users/nathanarnault/Documents/prog/BibliothequeTP1/app.cpp",
+  "file": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/app.cpp",
+  "output": "CMakeFiles/app.dir/app.cpp.o"
+},
+{
+  "directory": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/build",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/app.dir/src/Author.cpp.o -c /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Author.cpp",
+  "file": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Author.cpp",
+  "output": "CMakeFiles/app.dir/src/Author.cpp.o"
+},
+{
+  "directory": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/build",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/app.dir/src/Bibliotheque.cpp.o -c /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Bibliotheque.cpp",
+  "file": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Bibliotheque.cpp",
+  "output": "CMakeFiles/app.dir/src/Bibliotheque.cpp.o"
+},
+{
+  "directory": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/build",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/app.dir/src/Book.cpp.o -c /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Book.cpp",
+  "file": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Book.cpp",
+  "output": "CMakeFiles/app.dir/src/Book.cpp.o"
+},
+{
+  "directory": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/build",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/app.dir/src/Borrow.cpp.o -c /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Borrow.cpp",
+  "file": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Borrow.cpp",
+  "output": "CMakeFiles/app.dir/src/Borrow.cpp.o"
+},
+{
+  "directory": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/build",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/app.dir/src/Date.cpp.o -c /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Date.cpp",
+  "file": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Date.cpp",
+  "output": "CMakeFiles/app.dir/src/Date.cpp.o"
+},
+{
+  "directory": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/build",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/app.dir/src/Reader.cpp.o -c /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Reader.cpp",
+  "file": "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Reader.cpp",
+  "output": "CMakeFiles/app.dir/src/Reader.cpp.o"
+}
+]
