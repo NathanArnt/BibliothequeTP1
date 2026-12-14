@@ -5,10 +5,10 @@
 file(GLOB NEW_GLOB LIST_DIRECTORIES true "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/*")
 set(OLD_GLOB
   "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Author.cpp"
-  "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Bibliotheque.cpp"
   "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Book.cpp"
   "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Borrow.cpp"
   "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Date.cpp"
+  "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Library.cpp"
   "/Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Reader.cpp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")

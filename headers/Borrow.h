@@ -1,15 +1,15 @@
+#pragma once
+#include <string>
 #include "Date.h"
-#include "Reader.h"
-#include "Book.h"
 
 class Borrow {
-    private :
+    private:
+        std::string isbn_;
+        std::string readerId_;
         Date dateBorrowing_;
-        Book book_;
-        Reader readerId_;
     public:
-        Borrow(const Book book, const Date dateBorrowing, const Reader readerId);
-        Book getBook() const;
+        Borrow(const std::string& isbn, const std::string& readerId, const Date& dateBorrowing);
+        std::string getIsbn() const;
+        std::string getReaderId() const;
         Date getDateBorrowing() const;
-        Reader getReader() const;
 };

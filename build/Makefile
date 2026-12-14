@@ -189,30 +189,6 @@ src/Author.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Author.cpp.s
 .PHONY : src/Author.cpp.s
 
-src/Bibliotheque.o: src/Bibliotheque.cpp.o
-.PHONY : src/Bibliotheque.o
-
-# target to build an object file
-src/Bibliotheque.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Bibliotheque.cpp.o
-.PHONY : src/Bibliotheque.cpp.o
-
-src/Bibliotheque.i: src/Bibliotheque.cpp.i
-.PHONY : src/Bibliotheque.i
-
-# target to preprocess a source file
-src/Bibliotheque.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Bibliotheque.cpp.i
-.PHONY : src/Bibliotheque.cpp.i
-
-src/Bibliotheque.s: src/Bibliotheque.cpp.s
-.PHONY : src/Bibliotheque.s
-
-# target to generate assembly for a file
-src/Bibliotheque.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Bibliotheque.cpp.s
-.PHONY : src/Bibliotheque.cpp.s
-
 src/Book.o: src/Book.cpp.o
 .PHONY : src/Book.o
 
@@ -285,6 +261,30 @@ src/Date.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Date.cpp.s
 .PHONY : src/Date.cpp.s
 
+src/Library.o: src/Library.cpp.o
+.PHONY : src/Library.o
+
+# target to build an object file
+src/Library.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Library.cpp.o
+.PHONY : src/Library.cpp.o
+
+src/Library.i: src/Library.cpp.i
+.PHONY : src/Library.i
+
+# target to preprocess a source file
+src/Library.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Library.cpp.i
+.PHONY : src/Library.cpp.i
+
+src/Library.s: src/Library.cpp.s
+.PHONY : src/Library.s
+
+# target to generate assembly for a file
+src/Library.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/app.dir/build.make CMakeFiles/app.dir/src/Library.cpp.s
+.PHONY : src/Library.cpp.s
+
 src/Reader.o: src/Reader.cpp.o
 .PHONY : src/Reader.o
 
@@ -324,9 +324,6 @@ help:
 	@echo "... src/Author.o"
 	@echo "... src/Author.i"
 	@echo "... src/Author.s"
-	@echo "... src/Bibliotheque.o"
-	@echo "... src/Bibliotheque.i"
-	@echo "... src/Bibliotheque.s"
 	@echo "... src/Book.o"
 	@echo "... src/Book.i"
 	@echo "... src/Book.s"
@@ -336,6 +333,9 @@ help:
 	@echo "... src/Date.o"
 	@echo "... src/Date.i"
 	@echo "... src/Date.s"
+	@echo "... src/Library.o"
+	@echo "... src/Library.i"
+	@echo "... src/Library.s"
 	@echo "... src/Reader.o"
 	@echo "... src/Reader.i"
 	@echo "... src/Reader.s"

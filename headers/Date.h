@@ -1,13 +1,12 @@
 #pragma once
-#include <iostream>
 #include <ostream>
 
 class Date {
-    private : 
+    private:
         int month_;
         int day_;
         int year_;
-        bool isDate(int month, int day);
+        static bool isDate(int month, int day, int year);
     public:
         Date(int month, int day, int year);
         int getMonth() const;

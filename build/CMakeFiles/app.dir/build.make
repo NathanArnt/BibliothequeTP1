@@ -103,24 +103,10 @@ CMakeFiles/app.dir/src/Author.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/src/Author.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Author.cpp -o CMakeFiles/app.dir/src/Author.cpp.s
 
-CMakeFiles/app.dir/src/Bibliotheque.cpp.o: CMakeFiles/app.dir/flags.make
-CMakeFiles/app.dir/src/Bibliotheque.cpp.o: /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Bibliotheque.cpp
-CMakeFiles/app.dir/src/Bibliotheque.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/nathanarnault/Documents/prog/BibliothequeTP1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/app.dir/src/Bibliotheque.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/src/Bibliotheque.cpp.o -MF CMakeFiles/app.dir/src/Bibliotheque.cpp.o.d -o CMakeFiles/app.dir/src/Bibliotheque.cpp.o -c /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Bibliotheque.cpp
-
-CMakeFiles/app.dir/src/Bibliotheque.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/src/Bibliotheque.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Bibliotheque.cpp > CMakeFiles/app.dir/src/Bibliotheque.cpp.i
-
-CMakeFiles/app.dir/src/Bibliotheque.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/src/Bibliotheque.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Bibliotheque.cpp -o CMakeFiles/app.dir/src/Bibliotheque.cpp.s
-
 CMakeFiles/app.dir/src/Book.cpp.o: CMakeFiles/app.dir/flags.make
 CMakeFiles/app.dir/src/Book.cpp.o: /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Book.cpp
 CMakeFiles/app.dir/src/Book.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/nathanarnault/Documents/prog/BibliothequeTP1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/app.dir/src/Book.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/nathanarnault/Documents/prog/BibliothequeTP1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/app.dir/src/Book.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/src/Book.cpp.o -MF CMakeFiles/app.dir/src/Book.cpp.o.d -o CMakeFiles/app.dir/src/Book.cpp.o -c /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Book.cpp
 
 CMakeFiles/app.dir/src/Book.cpp.i: cmake_force
@@ -134,7 +120,7 @@ CMakeFiles/app.dir/src/Book.cpp.s: cmake_force
 CMakeFiles/app.dir/src/Borrow.cpp.o: CMakeFiles/app.dir/flags.make
 CMakeFiles/app.dir/src/Borrow.cpp.o: /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Borrow.cpp
 CMakeFiles/app.dir/src/Borrow.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/nathanarnault/Documents/prog/BibliothequeTP1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/app.dir/src/Borrow.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/nathanarnault/Documents/prog/BibliothequeTP1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/app.dir/src/Borrow.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/src/Borrow.cpp.o -MF CMakeFiles/app.dir/src/Borrow.cpp.o.d -o CMakeFiles/app.dir/src/Borrow.cpp.o -c /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Borrow.cpp
 
 CMakeFiles/app.dir/src/Borrow.cpp.i: cmake_force
@@ -148,7 +134,7 @@ CMakeFiles/app.dir/src/Borrow.cpp.s: cmake_force
 CMakeFiles/app.dir/src/Date.cpp.o: CMakeFiles/app.dir/flags.make
 CMakeFiles/app.dir/src/Date.cpp.o: /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Date.cpp
 CMakeFiles/app.dir/src/Date.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/nathanarnault/Documents/prog/BibliothequeTP1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/app.dir/src/Date.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/nathanarnault/Documents/prog/BibliothequeTP1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/app.dir/src/Date.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/src/Date.cpp.o -MF CMakeFiles/app.dir/src/Date.cpp.o.d -o CMakeFiles/app.dir/src/Date.cpp.o -c /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Date.cpp
 
 CMakeFiles/app.dir/src/Date.cpp.i: cmake_force
@@ -158,6 +144,20 @@ CMakeFiles/app.dir/src/Date.cpp.i: cmake_force
 CMakeFiles/app.dir/src/Date.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/src/Date.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Date.cpp -o CMakeFiles/app.dir/src/Date.cpp.s
+
+CMakeFiles/app.dir/src/Library.cpp.o: CMakeFiles/app.dir/flags.make
+CMakeFiles/app.dir/src/Library.cpp.o: /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Library.cpp
+CMakeFiles/app.dir/src/Library.cpp.o: CMakeFiles/app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/nathanarnault/Documents/prog/BibliothequeTP1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/app.dir/src/Library.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/app.dir/src/Library.cpp.o -MF CMakeFiles/app.dir/src/Library.cpp.o.d -o CMakeFiles/app.dir/src/Library.cpp.o -c /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Library.cpp
+
+CMakeFiles/app.dir/src/Library.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/app.dir/src/Library.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Library.cpp > CMakeFiles/app.dir/src/Library.cpp.i
+
+CMakeFiles/app.dir/src/Library.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/app.dir/src/Library.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Library.cpp -o CMakeFiles/app.dir/src/Library.cpp.s
 
 CMakeFiles/app.dir/src/Reader.cpp.o: CMakeFiles/app.dir/flags.make
 CMakeFiles/app.dir/src/Reader.cpp.o: /Users/nathanarnault/Documents/prog/BibliothequeTP1/src/Reader.cpp
@@ -177,10 +177,10 @@ CMakeFiles/app.dir/src/Reader.cpp.s: cmake_force
 app_OBJECTS = \
 "CMakeFiles/app.dir/app.cpp.o" \
 "CMakeFiles/app.dir/src/Author.cpp.o" \
-"CMakeFiles/app.dir/src/Bibliotheque.cpp.o" \
 "CMakeFiles/app.dir/src/Book.cpp.o" \
 "CMakeFiles/app.dir/src/Borrow.cpp.o" \
 "CMakeFiles/app.dir/src/Date.cpp.o" \
+"CMakeFiles/app.dir/src/Library.cpp.o" \
 "CMakeFiles/app.dir/src/Reader.cpp.o"
 
 # External object files for target app
@@ -188,10 +188,10 @@ app_EXTERNAL_OBJECTS =
 
 app: CMakeFiles/app.dir/app.cpp.o
 app: CMakeFiles/app.dir/src/Author.cpp.o
-app: CMakeFiles/app.dir/src/Bibliotheque.cpp.o
 app: CMakeFiles/app.dir/src/Book.cpp.o
 app: CMakeFiles/app.dir/src/Borrow.cpp.o
 app: CMakeFiles/app.dir/src/Date.cpp.o
+app: CMakeFiles/app.dir/src/Library.cpp.o
 app: CMakeFiles/app.dir/src/Reader.cpp.o
 app: CMakeFiles/app.dir/build.make
 app: CMakeFiles/app.dir/link.txt

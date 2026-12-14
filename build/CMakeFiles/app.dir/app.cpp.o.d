@@ -826,8 +826,9 @@ CMakeFiles/app.dir/app.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/stack.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/print \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/unistd.h \
-  /Users/nathanarnault/Documents/prog/BibliothequeTP1/headers/Reader.h \
-  /Users/nathanarnault/Documents/prog/BibliothequeTP1/headers/Date.h \
+  /Users/nathanarnault/Documents/prog/BibliothequeTP1/headers/Library.h \
   /Users/nathanarnault/Documents/prog/BibliothequeTP1/headers/Book.h \
+  /Users/nathanarnault/Documents/prog/BibliothequeTP1/headers/Date.h \
   /Users/nathanarnault/Documents/prog/BibliothequeTP1/headers/Author.h \
+  /Users/nathanarnault/Documents/prog/BibliothequeTP1/headers/Reader.h \
   /Users/nathanarnault/Documents/prog/BibliothequeTP1/headers/Borrow.h

@@ -1,8 +1,8 @@
 #include "../headers/Author.h"
 
-Author::Author(const std::string id,const std::string firstname,const std::string lastname, const Date birthday  ):id_(id),firstname_(firstname),lastname_(lastname),birthday_(birthday){};
+Author::Author(int id,const std::string firstname,const std::string lastname, const Date birthday  ):id_(id),firstname_(firstname),lastname_(lastname),birthday_(birthday){};
 
-std::string Author::getId() const {
+int Author::getId() const {
     return this->id_;
 }
 std::string Author::getFirstname() const {
@@ -11,9 +11,13 @@ std::string Author::getFirstname() const {
 std::string Author::getLastname() const {
     return this->lastname_;
 }
-const Date Author::getBirthday() {
+Date Author::getBirthday() const {
     return this->birthday_;
 }
 std::string Author::showName() const {
     return getFirstname()+" "+getLastname();
 }
+std::ostream& operator<<(std::ostream& os, const Author& a) {
+    os << "Id :" << a.getId() << ", Prénom : " << a.getFirstname() << ", Nom :" << a.getLastname() << ", Date de naissance :" << a.getBirthday();
+    return os;
+};
